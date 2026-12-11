@@ -1,0 +1,91 @@
+{
+ "title": "Bissonnet at Wilcrest",
+ "question": "How far is it to the other side?",
+ "views": {
+  "scan": {
+   "label": "Scan",
+   "text": "One Houston intersection, seen by laser from the air. {{cloud_points}} returns from the 2024 USGS survey are drawn here. Brighter ground reflected the laser more strongly, which is why the paint shows.",
+   "hint": ""
+  },
+  "measure": {
+   "label": "Measure",
+   "text": "Crossing Wilcrest on foot is {{cross_north_ft}} of roadway on the north side and {{cross_south_ft}} on the south, curb to curb. The streets are about {{width_south_ft}} wide away from the corners. The raised medians begin {{gap_west_ft}} (west), {{gap_south_ft}} (south) and {{gap_east_ft}} (east) beyond the middle of their crosswalks, so on those three legs none runs through to give a raised place to wait part-way. On the north leg a low raised strip, {{section_rise_north_ft}} high, stands in the line of the median where the crosswalk crosses it.",
+   "hint": "Measured from LiDAR, not surveyed and not checked on site. The east and west crossings could not be measured. The north strip's height is read from the terrain model; whether it is wide enough to wait on cannot be told from LiDAR."
+  },
+  "record": {
+   "label": "Record",
+   "text": "{{crashes_total}} crashes were reported within 250 ft of the centre in {{crashes_years}}: {{crashes_injury}} with an injury or possible injury, {{crashes_serious}} of them serious, {{crashes_fatal}} fatal. {{crashes_pedestrian}} involved a person on foot.",
+   "hint": "Each dot is one report, stacked where the record places it. Grey is no injury, orange an injury, red a serious one; a ring marks a person on foot. Positions are geocoded along street lines by the source and are not where each crash happened."
+  },
+  "design": {
+   "label": "Design",
+   "text": "The concept carries each median through its crosswalk as a refuge and sets every corner at a {{design_radius_ft}} radius, which mostly reshapes the long north-west corner. The north crossing, {{cross_north_ft}} today, becomes two stages of at most {{design_stage_north_ft}}; the south, {{cross_south_ft}} today, at most {{design_stage_south_ft}}.",
+   "hint": "A concept, not a design: the corner radius is untested against bus and truck turning paths, and the refuge noses against left turns. Crosswalks move out by up to {{design_crosswalk_move_ft}} to make room for the noses. The other three corners change by less than their measurement tolerance.",
+   "before": "Today",
+   "after": "Concept"
+  },
+  "section": {
+   "label": "Section",
+   "text": "A cut through each crossing. OpenRoads Designer builds the ground as a terrain of {{terrain_triangles}} triangles from the laser returns, carries both streets through it as alignments with profiles, and holds the concept as a second surface. Its raised islands cover {{design_island_area_sqft}} and take {{design_fill_cuyd}} of fill, with {{design_cut_cuyd}} removed where people cross at street level.",
+   "hint": "Ground from LiDAR, not surveyed. The islands are drawn at an assumed height above the pavement beside them; the quantities follow from that and are not an estimate for construction. Across the street, the dashed lines are the curb lines of the straight street carried to the crosswalk; near a corner the real curb stands further out.",
+   "legs": {
+    "north": "North",
+    "south": "South",
+    "east": "East",
+    "west": "West"
+   },
+   "sides": {
+    "north": "north side",
+    "south": "south side",
+    "east": "east side",
+    "west": "west side"
+   },
+   "refuge": "refuge",
+   "stage": "longest stage",
+   "width": "between the street's curb lines",
+   "elevation": "ft above sea level",
+   "scale": "Heights are drawn larger than widths, times",
+   "chart": "Ground across the crosswalk",
+   "pick": "Crossing",
+   "model": "Download the OpenRoads model (DGN)",
+   "modes": {
+    "across": "Across the street",
+    "along": "Along the median"
+   },
+   "mode": "Direction of the cut",
+   "cut": "cut-through, at street level",
+   "crosswalk": "crosswalk today",
+   "toward": "toward the intersection",
+   "away": "away from it",
+   "today_line": "ground today",
+   "concept_line": "concept surface"
+  },
+  "sheets": {
+   "label": "Sheets",
+   "text": "The same geometry as a plan sheet. Python writes the linework; AutoCAD, run by script, places it on the City of Houston template, dimensions it and plots it. Nothing on the sheet is drafted by hand.",
+   "hint": ""
+  }
+ },
+ "drag": {
+  "wide": "Drag to turn, scroll to move closer.",
+  "narrow": "Drag to turn, pinch to move closer."
+ },
+ "no_3d": "This browser cannot draw the scan in three dimensions, so a still image is shown. The words and figures are the same.",
+ "about": {
+  "heading": "About this study",
+  "method": "The scan is public airborne LiDAR. Curbs appear as small steps in ground height and paint as strong laser returns. Street widths, median positions and corner radii are measured on lines laid across each leg, and each figure carries a stated tolerance: the spread between neighbouring lines for widths, and the limit of the grid for positions and radii. Existing edges are then reconstructed as straight lines and tangent arcs, and the concept is built on them. Every figure in the text of this page comes from one register that names its source.",
+  "limits": "A concept study, not for construction. Existing geometry is from LiDAR, not a survey, and has not been checked on site. The north-west corner could not be fitted and is drawn as unresolved. The concept has no turning-path, drainage, signal or accessibility design. No safety benefit is claimed. This is independent academic work; the City of Houston's Bissonnet Corridor Safe Streets project is separate and is not represented here.",
+  "sources": [
+   "Elevation and intensity: USGS 3DEP LiDAR, TX_Houston_B24, flown 2024",
+   "Crashes: Houston-Galveston Area Council public crash layer, derived from TxDOT crash records, {{crashes_years}}",
+   "Street centrelines: City of Houston GIS"
+  ],
+  "software": "Python for data, measurement and geometry; OpenRoads Designer, run by Python script, for the terrain model, alignments, profiles and sections; AutoCAD for the sheet; three.js for this page.",
+  "figures": "All figures, with their sources"
+ },
+ "streets": {
+  "ew": "Bissonnet St",
+  "ns": "Wilcrest Dr"
+ },
+ "north": "North"
+}

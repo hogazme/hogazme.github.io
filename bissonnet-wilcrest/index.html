@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bissonnet at Wilcrest</title>
+<meta name="description" content="One Houston intersection, measured from public LiDAR, with a concept for shorter pedestrian crossings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<noscript><p class="noscript">This page needs JavaScript to show the scan and its figures.</p></noscript>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="compass" hidden><svg viewBox="-20 -20 40 40" aria-hidden="true"><circle r="18"/><path d="M0 -17L4.5 -8H-4.5Z"/><text y="6" text-anchor="middle"></text></svg></div>
+<img id="poster" src="img/poster.jpg" alt="LiDAR point cloud of the intersection of Bissonnet Street and Wilcrest Drive, Houston" hidden>
+
+<main class="plate">
+  <h1 id="title"></h1>
+  <p class="question" id="question"></p>
+  <p class="text" id="text" aria-live="polite"></p>
+  <div class="switch" id="switch" hidden role="group" aria-label="Show">
+    <button type="button" data-state="before" aria-pressed="true"></button>
+    <button type="button" data-state="after" aria-pressed="false"></button>
+  </div>
+  <p class="hint" id="hint"></p>
+</main>
+
+<nav class="views" id="views" aria-label="Views"></nav>
+<button type="button" class="about-open" id="about-open"></button>
+
+<section class="sheet-panel" id="sheet-panel" hidden aria-label="Plan sheet">
+  <a id="sheet-link" href="sheets/concept-plan.pdf"><img id="sheet-img" src="sheets/concept-plan.png" alt="Plan sheet: existing edges and the concept for Bissonnet Street at Wilcrest Drive"></a>
+  <p><a href="sheets/concept-plan.pdf" download>Download the sheet (PDF)</a> <a href="sheets/concept-plan.dwg" download>Download the drawing (DWG)</a></p>
+</section>
+
+<section class="section-panel" id="section-panel" hidden>
+  <div class="picks"><div class="legs" id="legs" role="group"></div><div class="legs" id="modes" role="group"></div></div>
+  <svg id="section-chart" role="img"></svg>
+  <p><span id="section-scale"></span> <a id="model-link" href="model/bissonnet-wilcrest.dgn" download></a></p>
+</section>
+
+<section class="about" id="about" hidden role="dialog" aria-modal="true" aria-labelledby="about-heading">
+  <div class="about-inner">
+    <button type="button" class="about-close" id="about-close">Close</button>
+    <h2 id="about-heading"></h2>
+    <p id="about-method"></p>
+    <p id="about-limits"></p>
+    <h3>Sources</h3>
+    <ul id="about-sources"></ul>
+    <p id="about-software"></p>
+    <p class="by" id="about-by"></p>
+    <details>
+      <summary id="figures-summary"></summary>
+      <table><tbody id="figures"></tbody></table>
+    </details>
+  </div>
+</section>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

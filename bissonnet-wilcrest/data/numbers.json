@@ -1,0 +1,459 @@
+{
+ "version": 1,
+ "numbers": {
+  "cloud_points": {
+   "text": "0.74 million",
+   "value": 743952,
+   "unit": "points",
+   "kind": "counted",
+   "source": "USGS 3DEP LiDAR, TX_Houston_B24 (2024), tile USGS_LPC_TX_Houston_B24_15RTN251285.laz: returns within 420 ft of the centre east-west and north-south, as drawn on the page"
+  },
+  "concept_triangles": {
+   "text": "144,597",
+   "value": 144597,
+   "unit": "triangles",
+   "kind": "counted",
+   "source": "OpenRoads Designer concept terrain (openroads/build_concept.py): today's LiDAR ground with the refuge islands raised 0.5 ft, an assumed height, and the cut-throughs lowered to the pavement: triangles of the concept terrain"
+  },
+  "crashes_cyclist": {
+   "text": "0",
+   "value": 0,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; first harmful event PEDALCYCLIST or any cyclist injury count"
+  },
+  "crashes_dark": {
+   "text": "45",
+   "value": 45,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; lighting condition beginning DARK"
+  },
+  "crashes_fatal": {
+   "text": "0",
+   "value": 0,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; fatal"
+  },
+  "crashes_injury": {
+   "text": "51",
+   "value": 51,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; fatal, serious, non-serious or possible injury"
+  },
+  "crashes_pedestrian": {
+   "text": "4",
+   "value": 4,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; first harmful event PEDESTRIAN or any pedestrian injury count"
+  },
+  "crashes_serious": {
+   "text": "2",
+   "value": 2,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; fatal or serious injury"
+  },
+  "crashes_total": {
+   "text": "150",
+   "value": 150,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; all severities"
+  },
+  "crashes_unlocated": {
+   "text": "0",
+   "value": 0,
+   "unit": "crashes",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson; records with no usable coordinates. The file is a map-window extract, so crashes the source could not locate cannot appear in it at all"
+  },
+  "crashes_years": {
+   "text": "2021–2025",
+   "value": "2021-2025",
+   "unit": "years",
+   "kind": "counted",
+   "source": "data/raw/bissonnet_wilcrest/crashes.geojson (H-GAC public crash layer derived from TxDOT crash records): located crashes within 250 ft of the intersection centre; first and last crash year"
+  },
+  "cross_north_ft": {
+   "text": "104 ft ± 7",
+   "value": 104.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 44 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 7
+  },
+  "cross_south_ft": {
+   "text": "94 ft ± 4",
+   "value": 94.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 50 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 4
+  },
+  "design_cross_east_ft": {
+   "text": "about 81 ft",
+   "value": 80.9,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; curb to curb along the middle of the east crosswalk",
+   "tolerance": 2
+  },
+  "design_cross_north_ft": {
+   "text": "about 80 ft",
+   "value": 79.7,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; curb to curb along the middle of the north crosswalk",
+   "tolerance": 7
+  },
+  "design_cross_south_ft": {
+   "text": "about 80 ft",
+   "value": 80.4,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; curb to curb along the middle of the south crosswalk",
+   "tolerance": 2
+  },
+  "design_cross_west_ft": {
+   "text": "about 81 ft",
+   "value": 81.3,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; curb to curb along the middle of the west crosswalk",
+   "tolerance": 2
+  },
+  "design_crosswalk_move_ft": {
+   "text": "15 ft",
+   "value": 14.7,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; the furthest any crosswalk moves out from its painted position, so that the refuge nose in front of it stays behind the cross street's curb line"
+  },
+  "design_cut_cuyd": {
+   "text": "about 6 cu yd",
+   "value": 6.3,
+   "unit": "cu yd",
+   "kind": "designed",
+   "source": "OpenRoads Designer concept terrain (openroads/build_concept.py): today's LiDAR ground with the refuge islands raised 0.5 ft, an assumed height, and the cut-throughs lowered to the pavement: the concept surface less today's ground, summed on a half-foot grid over every piece; where the concept is lower"
+  },
+  "design_fill_cuyd": {
+   "text": "about 9 cu yd",
+   "value": 9.4,
+   "unit": "cu yd",
+   "kind": "designed",
+   "source": "OpenRoads Designer concept terrain (openroads/build_concept.py): today's LiDAR ground with the refuge islands raised 0.5 ft, an assumed height, and the cut-throughs lowered to the pavement: the concept surface less today's ground, summed on a half-foot grid over every piece; where the concept is higher"
+  },
+  "design_island_area_sqft": {
+   "text": "about 1,110 sq ft",
+   "value": 1105.9,
+   "unit": "sq ft",
+   "kind": "designed",
+   "source": "OpenRoads Designer concept terrain (openroads/build_concept.py): today's LiDAR ground with the refuge islands raised 0.5 ft, an assumed height, and the cut-throughs lowered to the pavement: plan area of the raised pieces of the four refuge islands"
+  },
+  "design_radius_ft": {
+   "text": "15 ft",
+   "value": 15.0,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept parameter (docs/decisions.md): curb radius at all four corners; no turning-path check yet"
+  },
+  "design_refuge_east_ft": {
+   "text": "about 14 ft",
+   "value": 14.0,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; width of the waiting area in the east crosswalk, equal to the median width measured near its nose",
+   "tolerance": 2
+  },
+  "design_refuge_north_ft": {
+   "text": "about 19 ft",
+   "value": 19.5,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; width of the waiting area in the north crosswalk, equal to the median width measured near its nose",
+   "tolerance": 7
+  },
+  "design_refuge_south_ft": {
+   "text": "about 10 ft",
+   "value": 10.5,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; width of the waiting area in the south crosswalk, equal to the median width measured near its nose",
+   "tolerance": 2
+  },
+  "design_refuge_west_ft": {
+   "text": "about 17 ft",
+   "value": 17.0,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; width of the waiting area in the west crosswalk, equal to the median width measured near its nose",
+   "tolerance": 3
+  },
+  "design_stage_east_ft": {
+   "text": "about 40 ft",
+   "value": 40.0,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; longest stretch of roadway to cross in one go on the east crosswalk",
+   "tolerance": 2
+  },
+  "design_stage_north_ft": {
+   "text": "about 34 ft",
+   "value": 34.2,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; longest stretch of roadway to cross in one go on the north crosswalk",
+   "tolerance": 7
+  },
+  "design_stage_south_ft": {
+   "text": "about 45 ft",
+   "value": 44.9,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; longest stretch of roadway to cross in one go on the south crosswalk",
+   "tolerance": 2
+  },
+  "design_stage_west_ft": {
+   "text": "about 39 ft",
+   "value": 38.5,
+   "unit": "ft",
+   "kind": "designed",
+   "source": "concept model (planset.concept): straight curb and median lines through the LiDAR cross-sections, corners of 15 ft radius, medians carried through the crosswalks; longest stretch of roadway to cross in one go on the west crosswalk",
+   "tolerance": 3
+  },
+  "gap_east_ft": {
+   "text": "18 ft ± 3",
+   "value": 17.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median nose at station 58 ft less the middle of the crosswalk at station 40 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 3
+  },
+  "gap_north_ft": {
+   "text": "46 ft ± 3",
+   "value": 45.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median nose at station 89 ft less the middle of the crosswalk at station 44 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 3
+  },
+  "gap_south_ft": {
+   "text": "9 ft ± 3",
+   "value": 8.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median nose at station 59 ft less the middle of the crosswalk at station 50 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 3
+  },
+  "gap_west_ft": {
+   "text": "5 ft ± 3",
+   "value": 5.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median nose at station 58 ft less the middle of the crosswalk at station 53 ft; crosswalk position taken from the paint lines in the LiDAR intensity image and accepted on the review images under the author's delegation of 2026-12-08; not field-checked",
+   "tolerance": 3
+  },
+  "lidar_points": {
+   "text": "585,275",
+   "value": 585275,
+   "unit": "points",
+   "kind": "counted",
+   "source": "USGS tile USGS_LPC_TX_Houston_B24_15RTN251285.laz: returns inside the 770 by 720 ft analysis window"
+  },
+  "median_east_ft": {
+   "text": "20 ft ± 2",
+   "value": 19.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  },
+  "median_north_ft": {
+   "text": "19 ft ± 2",
+   "value": 18.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  },
+  "median_south_ft": {
+   "text": "16 ft ± 2",
+   "value": 16.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  },
+  "median_west_ft": {
+   "text": "14 ft ± 3",
+   "value": 14.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 3
+  },
+  "nose_east_ft": {
+   "text": "58 ft ± 2",
+   "value": 58.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; first of 8 consecutive stations with two median curb faces; measured along the centreline from the intersection centre",
+   "tolerance": 2
+  },
+  "nose_north_ft": {
+   "text": "89 ft ± 2",
+   "value": 89.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; first of 8 consecutive stations with two median curb faces; measured along the centreline from the intersection centre",
+   "tolerance": 2
+  },
+  "nose_south_ft": {
+   "text": "59 ft ± 2",
+   "value": 59.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; first of 8 consecutive stations with two median curb faces; measured along the centreline from the intersection centre",
+   "tolerance": 2
+  },
+  "nose_west_ft": {
+   "text": "58 ft ± 2",
+   "value": 58.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; first of 8 consecutive stations with two median curb faces; measured along the centreline from the intersection centre",
+   "tolerance": 2
+  },
+  "radius_NE_ft": {
+   "text": "21 ft ± 7",
+   "value": 20.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; line-arc-line fit to 864 curb-face cells, 100% of the arc covered",
+   "tolerance": 7
+  },
+  "radius_SE_ft": {
+   "text": "22 ft ± 6",
+   "value": 22.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; line-arc-line fit to 705 curb-face cells, 100% of the arc covered",
+   "tolerance": 6
+  },
+  "radius_SW_ft": {
+   "text": "22 ft ± 6",
+   "value": 22.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; line-arc-line fit to 706 curb-face cells, 100% of the arc covered",
+   "tolerance": 6
+  },
+  "section_fall_east_ft": {
+   "text": "0.8 ft ± 0.3",
+   "value": 0.8,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest less lowest ground along the middle of the east crosswalk, read 3 ft inside each curb line",
+   "tolerance": 0.3
+  },
+  "section_fall_north_ft": {
+   "text": "0.8 ft ± 0.3",
+   "value": 0.8,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest less lowest ground along the middle of the north crosswalk, read 3 ft inside each curb line",
+   "tolerance": 0.3
+  },
+  "section_fall_south_ft": {
+   "text": "0.4 ft ± 0.3",
+   "value": 0.4,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest less lowest ground along the middle of the south crosswalk, read 3 ft inside each curb line",
+   "tolerance": 0.3
+  },
+  "section_fall_west_ft": {
+   "text": "1.0 ft ± 0.3",
+   "value": 1.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest less lowest ground along the middle of the west crosswalk, read 3 ft inside each curb line",
+   "tolerance": 0.3
+  },
+  "section_rise_east_ft": {
+   "text": "0.1 ft ± 0.3",
+   "value": 0.1,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest ground in the line of the median along the middle of the east crosswalk, less the pavement just beside it",
+   "tolerance": 0.3
+  },
+  "section_rise_north_ft": {
+   "text": "0.5 ft ± 0.3",
+   "value": 0.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest ground in the line of the median along the middle of the north crosswalk, less the pavement just beside it",
+   "tolerance": 0.3
+  },
+  "section_rise_south_ft": {
+   "text": "0.1 ft ± 0.3",
+   "value": 0.1,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest ground in the line of the median along the middle of the south crosswalk, less the pavement just beside it",
+   "tolerance": 0.3
+  },
+  "section_rise_west_ft": {
+   "text": "0.2 ft ± 0.3",
+   "value": 0.2,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: highest ground in the line of the median along the middle of the west crosswalk, less the pavement just beside it",
+   "tolerance": 0.3
+  },
+  "terrain_triangles": {
+   "text": "882,303",
+   "value": 882303,
+   "unit": "triangles",
+   "kind": "counted",
+   "source": "OpenRoads Designer terrain model (openroads/build_model.py) from USGS 3DEP LiDAR ground returns; LiDAR, not a survey: triangles of the terrain model built from 441,872 ground returns"
+  },
+  "width_east_ft": {
+   "text": "81 ft ± 2",
+   "value": 80.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  },
+  "width_north_ft": {
+   "text": "80 ft ± 7",
+   "value": 79.5,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 7
+  },
+  "width_south_ft": {
+   "text": "80 ft ± 2",
+   "value": 80.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  },
+  "width_west_ft": {
+   "text": "81 ft ± 2",
+   "value": 81.0,
+   "unit": "ft",
+   "kind": "measured",
+   "source": "USGS 3DEP LiDAR TX_Houston_B24 (2024), 1 ft height-step raster; median of 5 lines at station 150 ft",
+   "tolerance": 2
+  }
+ }
+}
