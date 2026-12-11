@@ -4,19 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Activity-Space World Model</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Libre+Franklin:wght@400;500;600;700&family=STIX+Two+Text:ital@1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Overpass:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=STIX+Two+Text:ital@1&display=swap">
 <meta name="description" content="A demonstration of a world model of urban mobility and EV charging deployment, running live on synthetic data over Seattle.">
 <style>
 html{-webkit-text-size-adjust:100%}body{margin:0}img{max-width:100%}
 /* Layout: a chart of Seattle spans the page; the stage column floats over its empty eastern edge.
    Dark-first. City-lights palette on neutral greys: warmer and brighter = more visits = lower energy. Blue for stations and model output, pink for the target group. */
 :root{
-  --bg:#0E0E0F; --surface:#18181A; --ink:#EEEDEA; --muted:#9B9A96; --line:#2D2D30;
+  /* Page colours shared with the home page and portfolio; the map and data colours below are this page's own */
+  --bg:#0b1118; --surface:#131b24; --ink:#f3efe6; --muted:#a9adb3; --line:#232c36; --accent:#f2a93b;
   --water:#090C10; --ev:#4DA3FF; --target:#F06AA3; --ref:#74747A;
   --r0:#171717; --r1:#231D17; --r2:#32261A; --r3:#49321B; --r4:#66431C; --r5:#8B5C20; --r6:#B67D29; --r7:#DFAA45; --r8:#FBE7A6;
   --contour:#000000; color-scheme:dark;
   --display:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --body:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif;
+  --body:"Overpass",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --math:"STIX Two Text","Times New Roman",serif;
 }
 :root[data-theme="light"]{
@@ -31,12 +33,14 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14.
   padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,3.7vw,50px);line-height:1.05;letter-spacing:-.012em;margin:0;text-wrap:balance}
 .sub{margin:10px 0 0;max-width:74ch;font-size:16px}
-.by{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.by{margin:10px 0 0;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.back{display:inline-block;margin-bottom:22px;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none}
+.back:hover{color:var(--accent,var(--ev))}
 :focus-visible{outline:2px solid var(--ev);outline-offset:2px}
 
 nav.acts{display:flex;gap:6px 34px;flex-wrap:wrap;margin-top:22px}
 .act{display:flex;flex-direction:column;gap:1px}
-.act>span{font-size:12px;color:var(--muted)}
+.act>span{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
 .act>div{display:flex;gap:2px;border-top:1px solid var(--line)}
 .act button{font:500 14.5px var(--body);color:var(--muted);background:none;border:0;border-top:3px solid transparent;margin-top:-2px;padding:7px 12px 6px 0;cursor:pointer;white-space:nowrap}
 .act button+button{padding-left:12px}
@@ -84,7 +88,7 @@ nav.acts{display:flex;gap:6px 34px;flex-wrap:wrap;margin-top:22px}
 .more summary{cursor:pointer;font-size:13px;color:var(--muted)}
 .more summary:hover{color:var(--ink)}
 .eq{font-family:var(--math);font-style:italic;font-size:15.5px;line-height:1.45;margin-top:8px}
-.more pre{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:8px 0 0;padding:9px 11px;background:var(--bg);border:1px solid var(--line);border-radius:3px;white-space:pre-wrap;tab-size:2}
+.more pre{font:12px/1.5 var(--mono);margin:8px 0 0;padding:9px 11px;background:var(--bg);border:1px solid var(--line);border-radius:3px;white-space:pre-wrap;tab-size:2}
 
 .ctls{display:flex;flex-direction:column;gap:7px}
 .ctls details summary{cursor:pointer;font-size:12.5px;color:var(--muted)}
@@ -136,6 +140,7 @@ table.status td:last-child{padding-right:0;white-space:nowrap;text-align:right}
 <body>
 <div class="wrap">
   <header>
+    <a class="back" href="../portfolio/">&larr; Portfolio</a>
     <h1>A world model of how a city moves</h1>
     <p class="sub">It learns each neighborhood's latent energy landscape from noisy visit records, predicts how that landscape reorganises when a charging station opens, and plans deployment by imagining the years ahead.</p>
     <p class="by">Demonstration of the method - Hossein Gazmeh (hgazmeh@rice.edu)</p>

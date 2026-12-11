@@ -771,6 +771,19 @@ body {
     margin-bottom: 6px;
 }
 
+.info-section a {
+    color: var(--fg);
+    text-decoration: underline;
+    text-decoration-color: var(--dim);
+    text-underline-offset: 3px;
+    transition: color 0.15s, text-decoration-color 0.15s;
+}
+
+.info-section a:hover {
+    color: var(--accent);
+    text-decoration-color: var(--accent);
+}
+
 .info-steps {
     list-style: none;
     counter-reset: info-step;

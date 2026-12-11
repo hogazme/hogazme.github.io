@@ -54,13 +54,16 @@ let pcsMarkers = [];          // active Mapbox markers for PCS stations
    Initialization
    ============================================================ */
 
+// The metro shown when the page opens
+const DEFAULT_METRO = 'Chicago, IL--IN';
+
 mapboxgl.accessToken = MAPBOX_TOKEN;
 
 function initMaps() {
     const mapOptions = {
         container: 'left-map',
         style: MAP_STYLE,
-        center: [-73.78, 42.65],
+        center: [-87.65, 41.85],   // Chicago, the metro shown first
         zoom: 10,
         attributionControl: false
     };
@@ -78,7 +81,7 @@ function initMaps() {
         if (loaded === 2) {
             initCompare();
             populateSelector();
-            loadMetro(METROS[0]);
+            loadMetro(DEFAULT_METRO);
         }
     };
 
@@ -105,6 +108,7 @@ function populateSelector() {
         opt.textContent = metro;
         select.appendChild(opt);
     });
+    select.value = DEFAULT_METRO;
     select.addEventListener('change', (e) => loadMetro(e.target.value));
 }
 

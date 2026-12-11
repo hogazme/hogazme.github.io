@@ -1,10 +1,11 @@
 /* The story page (index.html): one full-width map, fixed under the top bar; the step cards float over its left side
    (desktop) or scroll over it (phone). Light only. */
-:root { --bg:#f5f5f7; --panel:#ffffff; --glass:rgba(255,255,255,.96); --ink:#1d1d1f; --ink2:#5f5f64; --line:#e3e3e8;
-  --accent:#0071e3; --link:#0066cc; --policy:#eb6834; --plan:#2a78d6; --alerts:#1baf7a; --none:#898781; --scenario:#898781;
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+:root { --bg:#f5f5f7; --panel:#ffffff; --glass:rgba(255,255,255,.96); --ink:#0b1118; --ink2:#5a626b; --line:#e3e3e8;
+  --accent:#0b1118; --link:#0066cc; --policy:#eb6834; --plan:#2a78d6; --alerts:#1baf7a; --none:#898781; --scenario:#898781;
+  --font: "Overpass", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --bar-h:52px; --gutter:24px; --card-w:clamp(380px, 30vw, 420px); --card-space:calc(var(--card-w) + 2 * var(--gutter));
-  --radius:16px; --shadow:0 0 0 1px rgba(0,0,0,.05), 0 2px 6px rgba(0,0,0,.06), 0 14px 36px rgba(0,0,0,.14);
+  --radius:6px; --shadow:0 0 0 1px rgba(0,0,0,.05), 0 2px 6px rgba(0,0,0,.06), 0 14px 36px rgba(0,0,0,.14);
   color-scheme: light; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -22,6 +23,8 @@ a:hover { text-decoration:underline; text-underline-offset:2px; }
 #bar a { color:var(--ink); min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 #bar a.home { font-weight:600; flex:0 1 auto; }
 #bar a:not(.home) { color:var(--link); flex:0 0 auto; }
+#bar a.back { color:var(--ink); font-weight:600; }
+#bar a.home { margin-right:auto; }
 
 /* ---- layout: the map fills the window under the bar; the cards float over its left side ---- */
 #story { position:relative; padding-top:var(--bar-h); }
@@ -54,7 +57,7 @@ a:hover { text-decoration:underline; text-underline-offset:2px; }
 .card h1 + *, .card h2 + *, .card h3 + * { margin-top:10px; }
 .card b { font-weight:600; }
 .card .lede { font-size:19px; line-height:1.45; letter-spacing:-.01em; }
-.card .small, .card .caption { font-size:13px; line-height:1.45; color:var(--ink2); }
+.card .small, .card .caption { font-family:var(--mono); font-size:12px; line-height:1.45; color:var(--ink2); }
 /* "Scroll to begin." on the title card: bold, red and larger (user request 2026-10-27) */
 .card .hint { font-size:18px; line-height:1.4; font-weight:700; color:#c62828; }
 [data-num] { font-variant-numeric:tabular-nums; white-space:nowrap; }
