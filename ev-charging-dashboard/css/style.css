@@ -6,7 +6,7 @@
 }
 
 :root {
-    /* Shared with the home page and portfolio */
+    /* Shared with the home page and the interactive work page */
     --bg: #0b1118;
     --fg: #f3efe6;
     --soft: #cfcdc7;
@@ -54,7 +54,7 @@ body {
     text-shadow: none;
 }
 
-/* === Back to the portfolio === */
+/* === Back to the interactive work page === */
 #back {
     position: absolute;
     top: 18px;
